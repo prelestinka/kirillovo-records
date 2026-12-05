@@ -55,9 +55,9 @@ kirillovo_marriages_1914 = marriage_records(
     # kirillovo-records PR #5 (prelestinka), перенесено 03.12.2026: имена из comment= разнесены по полям person(),
     # фамилия, стоявшая в поле имени, — на своё место; без сверки со сканом (порядок слов и лексикон имён).
     *marriage_month(Month.FEBRUARY,
-                    marriage(None, 2,
+                    marriage(5, 2,
                              groom=person("Михаил", "Павлович", "Кирсанов"), groom_marriage_num=1,
                              bride=person("Анна", "Михайловна", "Солдатова"), bride_marriage_num=1,
-                             case="д.14", page="л.81", reviewed=False),
+                             comment="поздняя регистрация: рег. 03.03.1921, брак 02.02.1914", case="д.14", page="л.81", reviewed=False),
                  ),
 )

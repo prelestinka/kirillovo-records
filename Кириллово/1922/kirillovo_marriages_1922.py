@@ -102,7 +102,7 @@ kirillovo_marriages_1922 = marriage_records(
                              case="д.15", page="л.502", reviewed=False),
                  ),
     *marriage_month(Month.NOVEMBER,
-                    marriage(None, 9,
+                    marriage(231, 9,
                              groom=person("Павел", "Алексеевич", "Жариков"), groom_marriage_num=1,
                              bride=person(None, comment="Никита Акулина"), bride_marriage_num=1,
                              case="д.14", page="л.357", reviewed=False),
