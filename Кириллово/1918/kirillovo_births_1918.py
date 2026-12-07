@@ -422,7 +422,7 @@ kirillovo_births_1918 = birth_records(
                  birth(None, Gender.FEMALE, 16, 17,
                        child=person("Елена"),
                        father=person("Порфирий", None, "Иванов"),
-                       mother=person(None, comment="законная жена его Христиния Порфириева"),
+                       mother=person("Христиния", "Порфириева", comment="законная жена его"),
                        page="385об",
                        reviewed=False),
                  birth(None, Gender.FEMALE, 17, 18,
