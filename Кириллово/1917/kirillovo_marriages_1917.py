@@ -70,19 +70,4 @@ kirillovo_marriages_1917 = marriage_records(
                              reviewed=False),
                     ),
     defaults=RecordDefaults(residence="Кириллово", status_male=PEASANT_MALE, status_female=PEASANT_FEMALE),
-    # --- Автоматически распознано (Batch OCR ЗАГС, reviewed=False) ---
-    # kirillovo-records PR #5 (prelestinka), перенесено 03.12.2026: имена из comment= разнесены по полям person(),
-    # фамилия, стоявшая в поле имени, — на своё место; без сверки со сканом (порядок слов и лексикон имён).
-    *marriage_month(Month.JANUARY,
-                    marriage(16, 24,
-                             groom=person("Тимофей", "Яковлев", "Лапшин"), groom_marriage_num=1,
-                             bride=person(None, comment="не разобрано"), bride_marriage_num=1,
-                             comment="поздняя регистрация: рег. 15.03.1920, брак 24.01.1917", case="д.14", page="л.31", reviewed=False),
-                 ),
-    *marriage_month(Month.JULY,
-                    marriage(1, 19,
-                             groom=person("Матвей", None, "Лисков"), groom_marriage_num=1,
-                             bride=person("Татьяна", None, "Тряшкина"), bride_marriage_num=1,
-                             comment="поздняя регистрация: рег. 22.07.1920, брак 19.07.1917", case="д.14", page="л.39", reviewed=False),
-                 ),
 )

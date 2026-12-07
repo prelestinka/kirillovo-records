@@ -1,10 +1,10 @@
 # Последняя выгрузка из рабочего репозитория; files — всё, что вправе лежать в этом дереве.
 schema = 1
-source_commit = "3b49c7e6862428ba549ced2fcf4789ef8db2662c"
-made_at = "2026-12-07T11:32:58+00:00"
+source_commit = "43f2a6964446353b0c98e3056abfda8d5cc7fe7d"
+made_at = "2026-12-07T12:16:41+00:00"
 verso_tag = "v0.1.66"
 verso_commit = "c6570003b15163775ed14d3540a836ab28a21c84"
-dsl_files = 416
+dsl_files = 421
 files = [
   ".github/workflows/ci.yml",
   ".gitignore",
@@ -381,6 +381,7 @@ files = [
   "Кириллово/1907/kirillovo_births_1907.py",
   "Кириллово/1907/kirillovo_deaths_1907.py",
   "Кириллово/1907/kirillovo_marriages_1907.py",
+  "Кириллово/1907/kirillovo_marriages_1907_d14.py",
   "Кириллово/1908/kirillovo_births_1908.py",
   "Кириллово/1908/kirillovo_deaths_1908.py",
   "Кириллово/1908/kirillovo_marriages_1908.py",
@@ -413,16 +414,20 @@ files = [
   "Кириллово/1918/kirillovo_births_1918.py",
   "Кириллово/1918/kirillovo_deaths_1918.py",
   "Кириллово/1918/kirillovo_marriages_1918.py",
+  "Кириллово/1918/kirillovo_marriages_1918_volost.py",
   "Кириллово/1919/kirillovo_births_1919.py",
   "Кириллово/1919/kirillovo_deaths_1919.py",
   "Кириллово/1919/kirillovo_marriages_1919.py",
+  "Кириллово/1919/kirillovo_marriages_1919_volost.py",
   "Кириллово/1920/kirillovo_births_1920.py",
   "Кириллово/1920/kirillovo_deaths_1920.py",
   "Кириллово/1920/kirillovo_divorces_1920.py",
   "Кириллово/1920/kirillovo_marriages_1920.py",
   "Кириллово/1920/kirillovo_marriages_1920_d41.py",
+  "Кириллово/1920/kirillovo_marriages_1920_volost.py",
   "Кириллово/1921/kirillovo_births_1921.py",
   "Кириллово/1921/kirillovo_marriages_1921.py",
+  "Кириллово/1921/kirillovo_marriages_1921_volost.py",
   "Кириллово/1922/kirillovo_births_1922.py",
   "Кириллово/1922/kirillovo_marriages_1922.py",
   "Кириллово/1923/kirillovo_births_1923.py",

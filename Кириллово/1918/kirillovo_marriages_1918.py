@@ -270,26 +270,11 @@ kirillovo_marriages_1918 = marriage_records(
     # --- Автоматически распознано (Batch OCR ЗАГС, reviewed=False) ---
     # kirillovo-records PR #5 (prelestinka), перенесено 03.12.2026: имена из comment= разнесены по полям person(),
     # фамилия, стоявшая в поле имени, — на своё место; без сверки со сканом (порядок слов и лексикон имён).
-    *marriage_month(Month.JUNE,
-                    marriage(5, 14,
-                             groom=person("Егор", "Иванович", "Селиванов"), groom_marriage_num=1,
-                             bride=person("Анна", "Даниловна", "Тарасова"), bride_marriage_num=1,
-                             case="д.14", page="л.37", reviewed=False),
-                 ),
+    # Записи д.14 этого импорта заменены чтением по скану 07.12.2026 (1919–1921 — по году регистрации).
     *marriage_month(Month.NOVEMBER,
-                    marriage(None, 15,
-                             groom=person("Иван", "Иванович", "Абашов"), groom_marriage_num=1,
-                             bride=person("Марина", "Михайловна", "Кукина"), bride_marriage_num=1,
-                             case="д.14", page="л.106", reviewed=False),
                     marriage(None, 21,
                              groom=person("Гавриил", None, "Ровеньков"), groom_marriage_num=1,
                              bride=person("Акулина", None, "Иляшкина"), bride_marriage_num=1,
                              case="д.15", page="л.324", reviewed=False),
-                 ),
-    *marriage_month(Month.DECEMBER,
-                    marriage(None, 20,
-                             groom=person("Григорий", "Михайлович", "Шишкин"), groom_marriage_num=1,
-                             bride=person("Дарья", "Кононовна"), bride_marriage_num=1,
-                             case="д.14", page="л.114", reviewed=False),
                  ),
 )
