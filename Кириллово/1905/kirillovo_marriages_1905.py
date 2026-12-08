@@ -98,7 +98,7 @@ kirillovo_marriages_1905 = marriage_records(
                  ),
     *marriage_month(Month.OCTOBER,
                     marriage(17, 2,
-                             groom=person("Иван", "Ефимов", "Кудиков"), groom_marriage_num=1,
+                             groom=person("Иван", "Ефимов", "Пудиков"), groom_marriage_num=2,
                              bride=person("Параскева", "Иванова", "Березина"), bride_marriage_num=1,
                              page="186об", reviewed=False),
                     marriage(18, 31,

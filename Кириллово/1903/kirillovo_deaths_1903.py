@@ -155,7 +155,7 @@ kirillovo_deaths_1903 = death_records(
                  ),
     *death_month(Month.JUNE,
                  death(19, Gender.MALE, 6, 6,
-                       deceased=person("Степан", comment="Запаснаго рядоваго села Кириллова Григория Егорова Стохина сын Степан"),
+                       deceased=person("Степан", comment="Запаснаго рядоваго села Кириллова Григория Ефимова Стохина сын Степан; причина смерти: от рожи"),
                        page="56об", reviewed=False),
                  death(20, Gender.MALE, 7, 8,
                        deceased=person("Сергей", comment="Крестьянки села Красной Дубровы Спасскаго уезда Анны Николаевой Соколовой сын Сергей Филиппов"),
